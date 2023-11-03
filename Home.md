@@ -1,8 +1,8 @@
 
 * build argobots
-* python run.py (for RocksDB)
-** MYFS_SUPERBLOCK_PATH : superblock path for my filesystem
-** db_path : the location of database file
+python run.py (for RocksDB)
+ MYFS_SUPERBLOCK_PATH : superblock path for my filesystem
+ db_path : the location of database file
 ** drive_ids : PCIe drives (enabled uio drivers beforehand)
 ** MYLIB_PATH : path for this library (compiled in run.py script)
 ** n_core : number of usable CPU cores (enabled/disabled by chcpu command within this script)
